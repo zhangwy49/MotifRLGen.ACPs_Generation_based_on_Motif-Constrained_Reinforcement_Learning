@@ -1,6 +1,8 @@
 # MotifRLGen: ACPs Generation based on Motif-Constrained Reinforcement Learning
 This project includes documents for MotifRLGen, a method for generating anticancer peptides against breast cancer and lung adenocarcinoma based on fixed motifs; and BiACPred, a method for predicting anticancer peptides specific to particular cancer types.
 
+![overview](overview.jpg)  
+
 ## 🔖 Data Available  
 For **BiACPred**, the data is provided in the [./BiACPred/data/](./BiACPred/data/) 
 Include sequences for peptides targeting breast cancer and lung adenocarcinoma and negative sequence
